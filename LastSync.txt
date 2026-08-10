@@ -1,9 +1,21 @@
-commit b40e6284f9944b8f3dc2b0edd2319d0c74660fd5 (HEAD -> master, origin/master, origin/HEAD)
-Author: Toke Høiland-Jørgensen <toke@toke.dk>
-Date:   Fri Jul 31 11:09:21 2026 +0200
+commit 6148a6aac8eb7e61cbfd9bd0fd842b5145c05d68 (HEAD -> master, origin/master, origin/HEAD)
+Author: Josef Schlehofer <pepe.schlehofer@gmail.com>
+Date:   Thu Aug 6 15:50:47 2026 +0200
 
-    bird2: bump to v2.19.2
+    bird2: document the OSPF alignment patch
     
-    Update to latest upstream bugfix release.
+    The patch carried only a subject line and a placeholder commit id, so
+    nothing recorded why marking struct top_hash_entry as PACKED fixes a
+    bus error, or whether it can be dropped.
     
-    Signed-off-by: Toke Høiland-Jørgensen <toke@toke.dk>
+    Restore the description and the sign-off from the commit that
+    introduced it in this feed, keeping the original author's wording,
+    and record the upstream status. Verified that BIRD 2.19.2 still
+    declares the structure without any alignment attribute, so the patch
+    is still needed.
+    
+    The header keeps the "---" separator the sibling patch uses, and
+    orders Signed-off-by last among the trailers.
+    
+    Signed-off-by: Josef Schlehofer <pepe.schlehofer@gmail.com>
+    Co-authored-by: Claude Fable 5 <noreply@anthropic.com>
