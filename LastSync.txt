@@ -1,13 +1,10 @@
-commit 4b9891b9136259f93294a424507ed24c5e8c1cbd (HEAD -> master, origin/master, origin/HEAD)
-Author: Josef Schlehofer <pepe.schlehofer@gmail.com>
-Date:   Thu Aug 6 10:11:16 2026 +0200
+commit ea8633da9c461a9bdc62a0323439d31180762e03 (HEAD -> master, origin/master, origin/HEAD)
+Author: Christian Marangi <ansuelsmth@gmail.com>
+Date:   Sun Oct 25 14:25:29 2026 +0100
 
-    opennds: remove package, moved to openwrt/packages
+    batmand: add version test validation
     
-    The package has been moved to the openwrt/packages feed, as
-    discussed in https://github.com/openwrt/routing/issues/184.
+    Add the test.version.sh to validate the version match the expected one in
+    the tool.
     
-    See https://github.com/openwrt/packages/pull/30171.
-    
-    Signed-off-by: Josef Schlehofer <pepe.schlehofer@gmail.com>
-    Co-authored-by: Claude Fable 5 <noreply@anthropic.com>
+    Signed-off-by: Christian Marangi <ansuelsmth@gmail.com>
