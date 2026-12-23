@@ -1,10 +1,8 @@
-commit ea8633da9c461a9bdc62a0323439d31180762e03 (HEAD -> master, origin/master, origin/HEAD)
-Author: Christian Marangi <ansuelsmth@gmail.com>
-Date:   Sun Oct 25 14:25:29 2026 +0100
+commit e6ce3af430da766998bcc8c4f6126e2892f60743 (HEAD -> master, origin/master, origin/HEAD)
+Merge: ea8633d c012009
+Author: Elektra Wagenrad <onelektra@gmx.net>
+Date:   Tue Dec 22 12:30:39 2026 +0100
 
-    batmand: add version test validation
+    Merge pull request #1211 from BKPepe/master-vis-revision
     
-    Add the test.version.sh to validate the version match the expected one in
-    the tool.
-    
-    Signed-off-by: Christian Marangi <ansuelsmth@gmail.com>
+    batmand, vis: fix revision info and drop dead build flags
