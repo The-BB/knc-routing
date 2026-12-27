@@ -1,8 +1,8 @@
-commit e6ce3af430da766998bcc8c4f6126e2892f60743 (HEAD -> master, origin/master, origin/HEAD)
-Merge: ea8633d c012009
+commit 519acc39b13a55272937b13dee6c837c9dba1a8d (HEAD -> master, origin/master, origin/HEAD)
+Merge: f5f4527 847bed1
 Author: Elektra Wagenrad <onelektra@gmx.net>
-Date:   Tue Dec 22 12:30:39 2026 +0100
+Date:   Sat Dec 26 17:43:04 2026 +0100
 
-    Merge pull request #1211 from BKPepe/master-vis-revision
+    Merge pull request #1223 from BKPepe/batmand-init
     
-    batmand, vis: fix revision info and drop dead build flags
+    batmand: fix the init script
